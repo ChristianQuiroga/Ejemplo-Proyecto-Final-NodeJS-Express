@@ -1,0 +1,20 @@
+{
+  "name": "ejemploproyectofinal",
+  "version": "1.0.0",
+  "description": "Proyecto final de Node.js Realizado en clase paso a paso, incio en clase 10",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "watch": "nodemon --watch . --ext js --exec \"npm run start\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "CQEnriquez",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
